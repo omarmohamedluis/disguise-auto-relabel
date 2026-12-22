@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "fabiospampinato.vscode-highlight",
+    "fabiospampinato.vscode-todo-plus",
+    "ms-python.debugpy",
+    "ms-python.python",
+    "ms-python.vscode-pylance",
+    "ms-python.vscode-python-envs",
+    "redhat.vscode-yaml",
+    "vesangelov.git-graph-next"
+  ]
+}

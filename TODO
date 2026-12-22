@@ -1,0 +1,45 @@
+
+*Atajos*                                      │  *Etiquetas*
+`Ctrl+Enter`      ☐  Añadir o quitar casilla  │  Tipo          @bug  @test
+`Alt+S`           ▶  Iniciar tarea            │  Para mí       @me
+`Alt+D`           ✔  Completar tarea          │  Para ti       @you
+`Alt+C`           ✘  Cancelar tarea           │  Prioridad     @critical  @high  @low
+`Ctrl+Shift+A`    ↓  Archivar finalizadas     │  Plazo         @today
+
+`Alt+Enter` también alterna la casilla. En Mac, usa `Cmd` en lugar de `Ctrl`.
+
+cositas:
+    ✔ añadir pestañas por tipo de layer (idealmente dinamicas, en funcion de los tipos de layers que haya en el timeline) @started(26-12-22 18:57) @done(26-12-22 19:19) @lasted(22m3s)
+    ☐ @low editar nombre con bloquecitos tipo grab, de uso unico, respetando el tipo de layer y sus parametros, además, básicos y avanzados, en los básicos, lo mas basico, tipo nombre, tipo, mapeo, y en los avanzados el resto de tokens
+    ☐ @low además, cunado hagamos los tokens en forma de cajitas arrastrables, poder poner separadores tipo barra vertical.
+    ☐ @low en videos, se puede incluir version? si es posible, añadir version como token (aunque tecnicamente sea mentirijilla) pero nos ocupamos en el back end, en el front, aparezca como un token más ¿es posible? si es posible, si es v0 que no lo ponga, solo a partir de v1
+    ✔ @test lista de ignorados para que se mantengan con su nombre original @started(26-12-22 19:19) @done(26-12-22 19:46) @lasted(27m38s)
+    ✔ @bug cuando un layer esta en up to date, y yo modifico el nombre, si el autoname esta activo, el nombre del layer deberia actualziarse, ahora se pone en pending update. @started(26-12-22 18:40) @done(26-12-22 18:45) @lasted(5m39s)
+    ☐ minimizar (para que se quede pequeñito renombrando y no ocupe tanto espacio en la interfaz)
+    ☐ rehacer readme en ingles y simplificarlo
+    ✔ @bug @test cunado hago update existing layers, que solo afecte a los layers del tipo seleccionado (audio, video, web...) @started(26-12-22 19:19) @done(26-12-22 19:46) @lasted(27m44s)
+    ☐ añadir grupo como tipo de layer
+    ✔ @test quitar el campo fields de la parte de abajo que sea layer, type, would become y state @started(26-12-22 19:23) @done(26-12-22 19:46) @lasted(23m59s)
+    ✔ en vez de la opcion de follow disguise para renombrar layers, que si selecciono otro a mano, si cambio yo de layer en designer, me siga siempre. @started(26-12-22 19:30) @done(26-12-22 19:30) @lasted(4s)
+    ✔ @test la opcion de rescan ahora me sobra, veo que funciona bien @started(26-12-22 19:26) @done(26-12-22 19:47) @lasted(21m2s)
+    ✔ todo, los que esten es estarted, que se pongan en amarillo clarito ¿podemos crear un todo.colors.started? @done(26-12-22 19:44)
+    ✔ el tab de ignore, que siempre sea el último. @started(26-12-22 19:43) @done(26-12-22 19:47) @lasted(4m8s)
+    ☐ poner que se ha desarollado por matt con la colaboracion de OML
+    ✔ @test añadir opcion de ignore al lado de los layers no actualizados @started(26-12-22 19:41) @done(26-12-22 19:47) @lasted(6m16s)
+    ✔ @test Boton de relabel type y relabel all @started(26-12-22 19:42) @done(26-12-22 19:47) @lasted(5m17s)
+    ✔ en las opciones inferiores de "token sugeridos" añadir un boton para meter un separador vertical "|" siempre el primero @started(26-12-22 19:48) @done(26-12-22 19:51) @lasted(3m25s)
+    ☐ @test  @critical comprobar TODOS LOS TIPOS DE LAYER!!!!!!!!!
+    ☐ @test @critical probar con mas versiones de d3.
+    ✔ @test boton de ignorar siempre, aunque este updated @started(26-12-22 19:51) @done(26-12-22 19:53) @lasted(2m54s)
+    ✔ ajustar escalado en la visa de layers @started(26-12-22 19:54) @done(26-12-22 19:58) @lasted(4m19s)
+    ☐ @low en la vista de layers, con el boton derecho sobre la cabecera, poder escojer que columnas se muestran, por ejemplo, time (punto de entrada del layer en timepo), duration, (duracion del layer), alomejor poder ajsutar el ancho de cada columna, alomejor recuperar fields... 
+    ✔ revisar mundo logueo @started(26-12-22 20:01) @done(26-12-22 20:10) @lasted(9m40s)
+    ✔ para cada tipo de layer, por defecto, que tenga sus 3 primeros fields mas importantes separados entre la linea vertical, ahora tienen todos el de video y pone unkown field logicamente @started(26-12-22 20:16) @done(26-12-22 20:22) @lasted(6m21s)
+    ☐ @high que pasa cunado muevo el proyecto a otro servidor? deberiamos guardar de forma local? un dblite o algo asi? json a pelo? @started(26-12-22 20:23)
+    ☐ @test @high probar en un proyecto nuevo cuando lleguemos hasta aquí
+    ☐ hacer una carpeta database con la base de datos potencial Y con las configuraciones por defecto, por ejemplo, el tipo de capas, los tokens de la capa, y alomejor separadas por version? podemos hacer algo tipo separadas por versiones pero en la raiz una que sea layers, con todos los tipos y lueog, si alguna version de disguise lo modifica, pones en la carpeta tipo 35.1 porque ahora audio incorpora un token llamado "x" y "sobreescriba" a la general? solo con los campos que indique la version nueva? asi es mas facil de mantener si los de disguise cambian cosas. ademas, con los tokens preferidos para cada tipo de layer.osea sera un json con el tipo de layer, los tokens disponibles y los tokens favoritos y el orden de los mismo afecte a como se ven en la app. y la cantidad de tokens por defecto en el nombre. seria layer :audio, tokens in name: 2, favourite tokens : ¨{audio}, {module}, {output}, avaliable tokens y toda la lista. la estructura de carpetas seria database /db (con la base de datos) layers (en la raiz el json layers y subcarpetas por cada version que modifique esto, y ya de paso, revisa en la documentacion de disguise si esto ha pasado desde la 30.7 para dejarlo ya hecho)
+
+
+
+
+Archive:

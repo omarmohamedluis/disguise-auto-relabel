@@ -1,0 +1,5 @@
+[
+  { "from": "30.7", "until": "32.0", "folder": "r30.7-31.x", "liveRename": false },
+  { "from": "32.0", "until": "32.3", "folder": "r32.0+", "liveRename": false },
+  { "from": "32.3", "folder": "r32.0+", "liveRename": true }
+]

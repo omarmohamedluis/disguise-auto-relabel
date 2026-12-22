@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Auto Relabel</title>
+    <meta name="disguise-plugin-window-size" content="720,560" />
+    <meta name="disguise-plugin-window-min-size" content="460,340" />
+    <meta name="disguise-plugin-window-resizable" content="true" />
+    <link rel="stylesheet" href="./web/static/css/style.css" />
+    <script type="module" src="./web/static/js/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Auto Relabel</h1>
+      <span id="version" class="chip">Designer</span>
+      <label class="toggle">
+        <input type="checkbox" id="enabled" checked />
+        Auto-rename
+      </label>
+      <span class="status">
+        <span class="dot" id="dot-py"></span>
+        Python
+      </span>
+      <span class="status">
+        <span class="dot" id="dot-ws"></span>
+        Live Update
+      </span>
+      <label class="toggle" title="Include layer types not used on this track">
+        <input type="checkbox" id="develop" />
+        Develop
+      </label>
+    </header>
+    <div id="connection" role="status">
+      <span id="message">Connecting to Designer...</span>
+      <button id="retry" hidden>Retry</button>
+    </div>
+
+    <div class="panel">
+      <div class="row">
+        <label>
+          Track
+          <select id="track"></select>
+        </label>
+        <label title="Selecting a different track pauses following">
+          <input type="checkbox" id="follow" checked />
+          Follow Designer
+        </label>
+        <span class="hint" id="trackinfo"></span>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="type-bar">
+        <div id="types" role="tablist" aria-label="Layer type"></div>
+        <select id="jump" aria-label="Jump to layer type" hidden></select>
+      </div>
+      <div id="typeInfo" class="hint" role="status"></div>
+      <div id="editor" role="tabpanel" hidden>
+        <div class="row">
+          <label for="template">Name template</label>
+          <input type="text" id="template" spellcheck="false"
+            title="Use {brightness:1} for one decimal. Empty values drop their preceding separator." />
+          <select id="insert" title="Insert a token at the cursor" aria-label="Insert token"></select>
+        </div>
+        <div class="row" id="tokens" aria-label="Main tokens"></div>
+        <div class="tplerr" id="tplerr" role="status"></div>
+        <div class="row actions">
+          <label id="stripLabel">
+            <input type="checkbox" id="stripExt" checked />
+            <span id="stripText"></span>
+          </label>
+        </div>
+      </div>
+      <div class="row actions" id="batchActions">
+        <button id="applyType" class="primary" title="Apply the selected type's template on this track">Relabel type</button>
+        <button id="applyAll" title="Apply all templates on this track">Relabel all</button>
+      </div>
+    </div>
+
+    <div class="panel" id="layers">
+      <table>
+        <thead>
+          <tr>
+            <th>Layer</th>
+            <th>Type</th>
+            <th>Would become</th>
+            <th>State</th>
+          </tr>
+        </thead>
+        <tbody id="rows">
+          <tr><td colspan="4" class="hint">Connecting...</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <details class="panel">
+      <summary>Log</summary>
+      <div id="log"></div>
+    </details>
+  </body>
+</html>

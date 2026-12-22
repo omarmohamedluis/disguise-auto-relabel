@@ -1,0 +1,7 @@
+{
+  "name": "Auto Relabel",
+  "description": "Automatically renames layers after the video clip and/or mapping assigned to them.",
+  "version": "0.1.01",
+  "entry": "index.html",
+  "requiresSession": true
+}

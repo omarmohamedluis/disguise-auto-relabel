@@ -1,0 +1,17 @@
+{
+  "todo.tags.names": ["bug", "me", "you", "critical", "high", "low", "today", "TEST"],
+  "todo.colors.tags.background": ["#FF91A4", "#82D6FF", "#76E4B7", "#E54545", "#E59F45", "#E5D145", "#AE81FF", "#A3E86F"],
+  "todo.colors.tags.foreground": ["#111827", "#111827", "#111827", "#000000", "#000000", "#000000", "#000000", "#111827"],
+  "highlight.regexes": {
+    "^(?![ \\t]*☐(?=[ \\t]).*[ \\t]@started\\b).+|^.*[ \\t]@(?:done|cancelled)\\b.*|@\\w+(?:\\([^\\r\\n)]*\\))?|([^@\\r\\n]+)": {
+      "filterLanguageRegex": "^todo$",
+      "regexFlags": "gm",
+      "decorations": [
+        {
+          "color": "#FFF2A8",
+          "light": { "backgroundColor": "#FFF2A8", "color": "#594600" }
+        }
+      ]
+    }
+  }
+}
