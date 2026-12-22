@@ -1,6 +1,6 @@
 {
   "name": "Auto Relabel",
-  "description": "Automatically renames layers after the video clip and/or mapping assigned to them.",
+  "description": "Preview and rename layers using a template for each layer type. Protect custom names with Ignore.",
   "version": "0.1.01",
   "entry": "index.html",
   "requiresSession": true

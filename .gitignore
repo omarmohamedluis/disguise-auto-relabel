@@ -1,0 +1,11 @@
+# Local Python and browser test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
